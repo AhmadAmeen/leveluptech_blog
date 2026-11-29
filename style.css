@@ -195,6 +195,7 @@ blockquote p{margin:0}
 .site-footer .disclosure-line{color:#a9adbb;padding-bottom:8px}
 .site-footer .disclosure-line a{color:#9cc4ff}
 .site-footer .copy{margin:0;font-size:13px;color:#7d8193}
+.site-footer .copy + .copy{margin-top:12px}
 
 @media (max-width:639px){
   .hero-links{flex-direction:column}

@@ -202,6 +202,7 @@ blockquote p{margin:0}
   .hero-links{flex-direction:column}
   .hero-links .button{justify-content:center}
   .about-blurb{flex-direction:column}
+  .byline .sep{display:none}
 }
 @media (max-width:420px){.foot-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}}
 @media (min-width:640px){

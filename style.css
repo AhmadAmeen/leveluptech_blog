@@ -38,7 +38,7 @@ img{max-width:100%;height:auto;display:block}
 .site-nav a:hover{background:#1f1f2b;color:#fff}
 .site-nav .yt{display:none}
 .disclosure-line{font-size:12.5px;line-height:1.5;color:var(--muted);margin:0 auto;padding-bottom:10px}
-.site-header .disclosure-line{color:#a9adbb}
+.site-header .disclosure-line{color:#c6c9d4;font-size:13.5px}
 .site-header .disclosure-line a{color:#9cc4ff}
 
 main.wrap{padding-top:28px;padding-bottom:56px}
@@ -187,7 +187,8 @@ blockquote p{margin:0}
 .foot-brand p{margin:0;max-width:40ch;line-height:1.6}
 .site-footer h3{color:#fff;font-size:12.5px;letter-spacing:1px;text-transform:uppercase;margin:0 0 10px}
 .site-footer ul{list-style:none;padding:0;margin:0}
-.site-footer li{margin:.45em 0}
+.site-footer li{margin:.2em 0}
+.site-footer li a{display:inline-block;padding:11px 0}
 .site-footer a{color:#d6d8e2;text-decoration:none}
 .site-footer a:hover{color:#f9a8d4}
 .foot-bottom{border-top:1px solid #23232f;padding-top:16px}
@@ -195,6 +196,11 @@ blockquote p{margin:0}
 .site-footer .disclosure-line a{color:#9cc4ff}
 .site-footer .copy{margin:0;font-size:13px;color:#7d8193}
 
+@media (max-width:639px){
+  .hero-links{flex-direction:column}
+  .hero-links .button{justify-content:center}
+  .about-blurb{flex-direction:column}
+}
 @media (max-width:420px){.foot-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}}
 @media (min-width:640px){
   .trust{grid-template-columns:repeat(3,1fr)}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reseller inventory spreadsheet: track cost, fees and profit | LevelUp Tech</title>
+<meta name="description" content="A reseller inventory spreadsheet: add each item once with a SKU, then log sales by SKU. Fees, profit and stock update by formula.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0d11" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://leveluptech-blog.pages.dev/reseller-inventory-profit-tracker/">
+<meta name="google-site-verification" content="ks3bsZcvirLIpwtMiSp-UQJEGWjuhD9gPpTGNpYYL9E">
+<!-- <meta name="msvalidate.01" content="PASTE_BING_CODE"> -->
+<meta property="og:site_name" content="LevelUp Tech">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reseller inventory spreadsheet: track cost, fees and profit">
+<meta property="og:description" content="A reseller inventory spreadsheet: add each item once with a SKU, then log sales by SKU. Fees, profit and stock update by formula.">
+<meta property="og:url" content="https://leveluptech-blog.pages.dev/reseller-inventory-profit-tracker/">
+<meta property="og:image" content="https://leveluptech-blog.pages.dev/assets/og-reseller-inventory-spreadsheet.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Reseller inventory spreadsheet: track cost, fees and profit">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://leveluptech-blog.pages.dev/assets/og-reseller-inventory-spreadsheet.jpg">
+<meta name="twitter:image:alt" content="Reseller inventory spreadsheet: track cost, fees and profit">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="LevelUp Tech" href="/rss.xml">
+<link rel="stylesheet" href="/css/style.8acccd435d.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Reseller inventory spreadsheet: track cost, fees and profit", "description": "A reseller inventory spreadsheet: add each item once with a SKU, then log sales by SKU. Fees, profit and stock update by formula.", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "author": {"@type": "Person", "name": "Emma Reed", "url": "https://leveluptech-blog.pages.dev/about/"}, "publisher": {"@type": "Organization", "name": "LevelUp Tech", "logo": {"@type": "ImageObject", "url": "https://leveluptech-blog.pages.dev/assets/logo-192.png"}}, "image": "https://leveluptech-blog.pages.dev/assets/og-reseller-inventory-spreadsheet.jpg", "mainEntityOfPage": "https://leveluptech-blog.pages.dev/reseller-inventory-profit-tracker/"}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QKMNNS7VVX"></script>
+<script>try{if(localStorage.getItem('ga_off')==='1')window['ga-disable-G-QKMNNS7VVX']=true;}catch(e){}window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('js',new Date());gtag('config','G-QKMNNS7VVX');document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a||!a.href)return;try{var u=new URL(a.href);if(u.hostname!==location.hostname){gtag('event','outbound_click',{transport_type:'beacon',link_url:a.href,link_text:(a.textContent||'').trim().slice(0,100)});}}catch(err){}},true);</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><img src="/assets/logo-64.png" width="32" height="32" alt="">LevelUp Tech</a>
+    <nav class="site-nav" aria-label="Main"><a href="/#latest">Guides</a><a href="/free-checklist/"><span class="long">Free checklist</span><span class="short">Checklist</span></a><a href="/about/">About</a><a class="yt" href="https://www.youtube.com/@LevelUpTech007">YouTube</a></nav>
+  </div>
+</header>
+<div class="disclosure-bar"><p class="disclosure-line wrap">Some links earn us a commission if you buy a paid plan. <a href="/affiliate-disclosure/">How this works</a>.</p></div>
+<main id="main" class="wrap">
+<article class="post">
+<header class="post-head">
+<p class="crumbs"><a href="/">Home</a> › <a href="/#latest">Guides</a></p>
+<h1>Reseller inventory spreadsheet: track cost, fees and profit</h1>
+<p class="byline"><img decoding="async" loading="lazy" src="/assets/logo-64.png" width="26" height="26" alt=""><span>By <a href="/about/">Emma Reed</a> (pen name)</span><span class="sep">·</span><span>Published <time datetime="2026-12-24">24 Dec 2026</time></span></p>
+<p class="meta"><span>Sample data checked 23 Dec 2026</span><span>6 min read</span></p>
+</header>
+<div class="prose">
+<div class="disclosure-box"><p><strong>Disclosure:</strong> I sell the tracker shown in this post. The sample rows in every screenshot are fictional, so you can see the formulas working without anyone's real sales in the picture.</p></div>
+<p class="answer"><strong>Short answer:</strong> a good reseller inventory spreadsheet makes you type each item once. Give the item a short SKU code when you buy it, with its cost. When it sells, type only that SKU and the sale facts. The item name and cost pull in by formula, the platform fee and order profit calculate, and your stock count and dashboard totals update themselves. If you are typing the same jacket into an inventory sheet, a sales sheet and a profit sheet, the three copies will drift apart. One item, one row, one code is the fix.</p>
+<p><a class="button" href="https://leveluptech007.gumroad.com/l/reseller-inventory-spreadsheet?utm_source=blog&utm_medium=post&utm_campaign=blog-loop&utm_content=BLOG-20261224-FG13-top">See the tracker on Gumroad ($7.99, 30-day full refund)</a></p>
+<p class="small">Excel (.xlsx) file. Tested in Google Sheets, not in Microsoft Excel. 30-day full refund.</p>
+<figure class="hero"><img decoding="async" fetchpriority="high" loading="eager" src="/assets/og-reseller-inventory-spreadsheet.jpg" width="1200" height="630" alt="Dashboard of the reseller inventory spreadsheet showing gross sales, cost of items sold, platform fees, order profit, net profit, units in stock and stock value at cost, from fictional sample rows"><figcaption>The Dashboard tab of the tracker I sell, filled with fictional sample rows. Unsold stock value is shown separately and does not reduce net profit. Screenshot checked 23 Dec 2026.</figcaption></figure>
+<details class="toc" open><summary>In this guide</summary><ol><li><a href="#the-problem-the-same-item-typed-three-times">The problem: the same item typed three times</a></li><li><a href="#the-fix-add-the-item-once-sell-it-by-sku">The fix: add the item once, sell it by SKU</a></li><li><a href="#a-worked-example-with-fictional-numbers">A worked example, with fictional numbers</a></li><li><a href="#what-to-check-before-you-trust-any-tracker">What to check before you trust any tracker</a></li><li><a href="#honest-limits">Honest limits</a></li><li><a href="#the-tracker-i-sell">The tracker I sell</a></li></ol></details>
+<h2 id="the-problem-the-same-item-typed-three-times">The problem: the same item typed three times</h2>
+<p>A common setup starts with one sheet for stock, then adds a second for sales and a third for profit after fees and shipping. Each sheet needs the item name and what it cost, so each sheet gets its own typed copy.</p>
+<p>That is where the numbers go wrong. You correct the cost in one sheet and not the others. A return goes back into stock in your head but not in the sheet. At the end of the month the profit figure is a guess, and you cannot tell which item actually made money after the platform fee, the shipping you paid and the cost of the item itself.</p>
+<p>The columns you need are not complicated: SKU, item, quantity, cost, sale date, sale price, shipping charged, fee rate, shipping paid and other selling cost. The hard part is keeping those facts in one place so they cannot disagree with each other.</p>
+<h2 id="the-fix-add-the-item-once-sell-it-by-sku">The fix: add the item once, sell it by SKU</h2>
+<p>The tracker in the screenshots works like this:</p>
+<ol><li><strong>Inventory:</strong> add each item once, with your own short SKU code (A001, A002 and so on), quantity bought and cost each. Yellow cells are yours to type in. Blue-grey cells are formulas.</li><li><strong>Orders:</strong> one row per sale. Type the SKU, quantity sold, sale price, shipping charged, your platform fee rate and shipping you paid. Item name, gross, fee amount, cost of items sold and order profit fill in by formula.</li><li><strong>Returns:</strong> one row per return. A restocked item goes back into stock, and its cost goes back into stock value, so the cost is counted once, not twice.</li><li><strong>Dashboard:</strong> gross sales, cost of items sold, fees, order profit, refunds, expenses and net profit, plus units in stock and stock value at cost.</li><li><strong>Monthly:</strong> profit by month from your order, return and expense dates.</li><li><strong>Expenses:</strong> enter costs that are not tied to one order. The Dashboard subtracts them when it works out net profit.</li><li><strong>Mileage:</strong> a log only. Mileage is not included in net profit.</li></ol>
+<p>Check columns warn you about a mistyped SKU, a duplicate SKU, or selling more than you bought. Items listed a long time get flagged after a day limit you can change, which is the prompt to reprice or relist instead of forgetting them.</p>
+<figure><img decoding="async" src="/assets/reseller-inventory-sku-stock.webp" width="1520" height="414" alt="Inventory tab of the reseller inventory spreadsheet with fictional sample items A001 to A005, cost each, quantity bought, quantity sold, quantity in stock and status calculated by formula" loading="lazy"><figcaption>Inventory tab, fictional sample rows. The denim jacket A001 shows 0 in stock after selling. The running shoes A002 show 1 in stock after 2 of 3 sold. Screenshot checked 23 Dec 2026.</figcaption></figure>
+<h2 id="a-worked-example-with-fictional-numbers">A worked example, with fictional numbers</h2>
+<p>Take the sample denim jacket, SKU A001. It cost $12.00. It sold for $38.00 plus $6.00 shipping charged to the buyer, so gross is $44.00. At a 13% fee rate, the platform fee is $5.72. Shipping you paid was $6.00. Order profit is $44.00 minus $5.72, minus $6.00, minus the $12.00 cost: <strong>$20.28</strong>.</p>
+<p>You typed the SKU, the sale price, the shipping charged, the fee rate and the shipping you paid. You did not retype the item name or its cost, and you did not work out the fee or the profit by hand. That is the whole point: the arithmetic happens the same way on every row, including the row you enter tired at midnight.</p>
+<p>Partial sales work the same way. In the sample, 3 pairs of running shoes were bought and 2 sold, so 1 stays in stock and only the cost of the 2 sold pairs counts against profit. The pair still on the shelf is stock value, not a loss.</p>
+<figure><img decoding="async" src="/assets/reseller-orders-sku-profit.webp" width="1790" height="414" alt="Orders tab of the reseller inventory spreadsheet showing fictional sales for SKUs A001, A002 and A004 with gross, fee amount, cost of items sold and order profit calculated by formula" loading="lazy"><figcaption>Orders tab, fictional sample rows. A001 shows the $20.28 order profit from the worked example above. Screenshot checked 23 Dec 2026.</figcaption></figure>
+<h2 id="what-to-check-before-you-trust-any-tracker">What to check before you trust any tracker</h2>
+<p>Whichever spreadsheet you use, paid or your own, check these four things:</p>
+<ul><li><strong>The fee rate is yours to enter.</strong> Platform fee rates change, and they differ by category and account. A tracker that hard-codes a rate will quietly go stale. Type the rate that applies to you, and check the current rate on your platform page. This tracker applies your fee rate to sale price plus shipping charged. Platforms calculate fees differently, and some add a flat fee per order. Check yours, and enter any flat fee under other selling cost.</li><li><strong>Returns put cost back.</strong> If a returned item goes back on the shelf, its cost belongs in stock value again. If the sheet counts that cost against profit and keeps it in stock, you have charged yourself twice.</li><li><strong>Unsold stock is not a loss.</strong> Money tied up in stock matters, and you should see it as its own number. It should not reduce this month's profit as if the items were thrown away.</li><li><strong>It is not tax software.</strong> This file has no tax tab and makes no tax claims. It tracks stock, fees and profit so your records are straight. Tax rules are a separate job.</li></ul>
+<h2 id="honest-limits">Honest limits</h2>
+<p>The figures are only as good as the numbers you enter. The tracker does not connect to any selling platform, so you type sales in yourself. The sample rows are fictional and you delete them to start. The file was tested in Google Sheets. The Excel file has not been tested in Microsoft Excel, so if you open it in Excel, check the formulas on the sample rows before you trust it with real stock.</p>
+<p>It also will not tell you what to buy or what price to charge. It answers one question well: after fees, shipping and cost, what did each item actually make, and what is still sitting in stock?</p>
+<h2 id="the-tracker-i-sell">The tracker I sell</h2>
+<p><a class="button" href="https://leveluptech007.gumroad.com/l/reseller-inventory-spreadsheet?utm_source=blog&utm_medium=post&utm_campaign=blog-loop&utm_content=BLOG-20261224-FG13-end">Reseller Inventory Spreadsheet and Profit Tracker for Google Sheets on Gumroad</a></p>
+<p class="small">Excel (.xlsx) file. Tested in Google Sheets, not in Microsoft Excel. 30-day full refund.</p>
+<p>I sell this: one spreadsheet file with 8 tabs (StartHere, Dashboard, Inventory, Orders, Returns, Expenses, Mileage, Monthly), a Start Here guide in PDF, and fictional sample rows already filled in so you can see every formula working. It is $7.99 with a 30-day full refund. If it does not work for you, ask for your money back within 30 days.</p>
+<p>For the rest of a small online business on free and low-cost tools, see <a href="/">more LevelUp Tech guides</a>.</p>
+<p class="checklist-line">Want the 1-page version? <a href="https://leveluptech-blog.pages.dev/free-checklist/?utm_source=blog&utm_medium=end-of-post&utm_campaign=value-funnel&utm_content=BLOG-EOP-17Dec">Get the free checklist</a>.</p>
+<aside class="author-box" aria-label="About the author">
+<img decoding="async" loading="lazy" src="/assets/logo-192.png" width="56" height="56" alt="LevelUp Tech logo">
+<div><p class="name">Emma Reed</p>
+<p>Emma Reed writes LevelUp Tech's step-by-step guides on free and low-cost tools for starting an online business. Screenshots come from our own accounts or the vendor's public pages, and every price is dated.</p>
+<p>The screen recordings in our YouTube videos are real captures of the actual tools. <a href="/about/">How we work</a>.</p></div>
+</aside>
+</div>
+</article>
+<section class="related" aria-label="Related guides"><h2>Keep reading</h2><ul class="post-list"><li class="post-item"><a href="/does-nordvpn-renew-automatically/"><img decoding="async" class="thumb" src="/assets/thumb-nordvpn-auto-renew.webp" width="640" height="336" alt="" loading="lazy"><div><h3 class="post-title">Does NordVPN Renew Automatically?</h3><p class="post-desc">Yes. NordVPN renews automatically unless you turn auto-renewal off. Yearly billing can be charged up to 14 days early. Here is how to check and switch it off.</p><p class="meta"><span>Sources checked 21 Dec 2026</span><span>7 min read</span></p></div></a></li><li class="post-item"><a href="/email-list-without-website/"><img decoding="async" class="thumb" src="/assets/thumb-email-list-without-website.webp" width="640" height="336" alt="" loading="lazy"><div><h3 class="post-title">How to Build an Email List Without a Website (Free)</h3><p class="post-desc">You can collect emails without a website: a free sign-up page, a thank-you page and an automatic welcome email. Here is the build from our own Systeme.io free account, plus the one thing you still need, a domain for sending.</p><p class="meta"><span class="ok">Prices checked 29 Nov 2026</span><span>Screenshots captured 23 to 24 Nov 2026</span><span>8 min read</span></p></div></a></li><li class="post-item"><a href="/systeme-io-free-plan-limits/"><img decoding="async" class="thumb" src="/assets/thumb-systeme-io-free-plan-limits.webp" width="640" height="336" alt="" loading="lazy"><div><h3 class="post-title">Systeme.io Free Plan Limits (2026): What You Actually Get</h3><p class="post-desc">The Systeme.io free plan gives you 2,000 contacts, 3 funnels, 1 automation rule and a $10,000 lifetime sales cap. Here is every limit, from our own account, and when Startup ($17/mo) is worth it.</p><p class="meta"><span class="ok">Prices checked 22 Dec 2026</span><span>Limits captured 25 Nov 2026</span><span>8 min read</span></p></div></a></li></ul></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><img src="/assets/logo-64.png" width="28" height="28" alt="" loading="lazy">LevelUp Tech</a>
+        <p>Free-plan guides for starting an online business, with real screenshots and dated prices. Written by Emma Reed.</p>
+      </div>
+      <div class="foot-cols">
+      <div>
+        <h3>Follow</h3>
+        <ul><li><a href="https://www.youtube.com/@LevelUpTech007">YouTube</a></li><li><a href="https://www.pinterest.com/muhammadahmad3597/">Pinterest</a></li><li><a href="/rss.xml">RSS feed</a></li></ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul><li><a href="/free-checklist/">Free checklist</a></li><li><a href="/about/">About</a></li><li><a href="/affiliate-disclosure/">Affiliate disclosure</a></li><li><a href="/privacy/">Privacy</a></li></ul>
+      </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p class="disclosure-line">Some links earn us a commission if you buy a paid plan. <a href="/affiliate-disclosure/">How this works</a>.</p>
+      <p class="copy indep">LevelUp Tech is an independent site. We're a Systeme.io and NordVPN affiliate, but neither company operates, reviews or endorses this site.</p>
+      <p class="copy">© 2026 LevelUp Tech. Prices and plan limits change; every post shows the date we last checked them.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
